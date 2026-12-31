@@ -10,7 +10,9 @@
 
 ## About me
 
-I'm a sustainability architect turned data scientist, and I love identifying problems, analyzing data and building technical solutions for them. The projects below are where I've done exactly that.
+I'm an architect turned data scientist. While working in architecture, I kept asking whether the data we relied on was complete, genuine and true to what was happening on the ground, so I taught myself Python to find out. Now I use data science to help people make sustainable, data-backed decisions. 
+
+I'm based in Bengaluru and open to data scientist, data analyst and machine learning roles.
 
 ## Skills
 
@@ -20,6 +22,7 @@ I'm a sustainability architect turned data scientist, and I love identifying pro
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
