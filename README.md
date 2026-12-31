@@ -31,6 +31,13 @@ I'm a sustainability architect turned data scientist, and I love identifying pro
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
+## Education & certifications
+
+- **Advanced Certification in Data Science & AI**, IIT Roorkee · Intellipaat (2025–26)
+- **MSc Climate Resilience & Environmental Sustainability in Architecture**, University of Liverpool, Distinction (2023–24)
+- **Bachelor of Architecture**, Visvesvaraya Technological University (2017–22)
+- **Short courses** in SQL, Python, AI and sustainability · [*View certificates*](https://drive.google.com/drive/folders/1t-ebCSpW4u8pRZ960_g-SX7gn6N5zTde?usp=sharing)
+
 ## Featured projects
 
 <p align="center"><a href="https://github.com/Rupali-Gauravaram/bengaluru-urban-forestry"><img src="./assets/urban-forestry.svg" alt="Bengaluru Urban Forestry: live API" width="50%"></a><a href="https://github.com/Rupali-Gauravaram/customer-churn-prediction"><img src="./assets/churn.svg" alt="Customer Churn Prediction" width="50%"></a><a href="https://github.com/Rupali-Gauravaram/freight-demand-forecasting"><img src="./assets/freight.svg" alt="Freight Demand Forecasting" width="50%"></a><a href="https://github.com/Rupali-Gauravaram/gemini-exec-brief-api"><img src="./assets/gemini.svg" alt="PDF Report to Executive Brief (LLM)" width="50%"></a><a href="https://github.com/Rupali-Gauravaram/Heart_Disease_Diagnostic"><img src="./assets/heart.svg" alt="Heart Disease Classifier" width="50%"></a><a href="https://github.com/Rupali-Gauravaram/azure-automl-insurance-charges"><img src="./assets/azure-insurance.svg" alt="Azure AutoML: Insurance Charges" width="50%"></a></p>
